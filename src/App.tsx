@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const FEET_PER_METER = 3.280839895013123;
 const PIXELS_PER_METER = 256;
